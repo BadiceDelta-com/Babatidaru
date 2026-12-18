@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" fill="none">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0v7" stroke="#71909d" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <linearGradient id="boom" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffe66e"/><stop offset="1" stop-color="#FFD405"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#8299a2"/><stop offset="1" stop-color="#405b68"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#668491" stroke-width="1" opacity=".65">
+    <path d="M52 342H709M74 350h604M112 360h521"/>
+    <path d="M110 322v42m515-42v42M110 355h515m-509-4-6 4 6 4m503-8 6 4-6 4"/>
+    <path d="M470 67h164M470 67v39m164-39v28m-158-24-6-4 6-4m152 0 6 4-6 4" stroke-dasharray="4 4"/>
+    <path d="M51 272h35m-17-17v34m635-147h26m-13-13v26"/>
+    <circle cx="69" cy="272" r="8"/><circle cx="717" cy="142" r="7"/>
+  </g>
+  <g font-family="Consolas,monospace" font-size="10" fill="#9ab0b9" letter-spacing="1">
+    <text x="350" y="370">A</text>
+    <text x="545" y="59">B</text>
+  </g>
+  <!-- Telescopic boom, nested sections and cable -->
+  <g stroke-linejoin="round">
+    <path d="m368 239 223-143 9 10-218 153z" fill="#a8bac0" stroke="#233d49" stroke-width="2"/>
+    <path d="m399 219 166-111 11 13-162 119z" fill="url(#boom)" stroke="#665321" stroke-width="2"/>
+    <path d="m377 231 130-85 20 24-126 90z" fill="url(#boom)" stroke="#665321" stroke-width="2"/>
+    <path d="m390 234 112-75 7 9-110 78z" fill="#FFD405" stroke="#a88913"/>
+    <path d="m505 147 20 24 6-5-19-24zm58-40 13 16 6-4-12-17z" fill="#b09112" stroke="#665321"/>
+    <path d="m588 95 14 2 7 11-9 10-11-8z" fill="#FFD405" stroke="#665321" stroke-width="2"/>
+    <circle cx="599" cy="106" r="5" fill="#334c58" stroke="#b5c5ca"/>
+    <path d="M366 227 590 91l13 3M606 105v78m-4-75v75" stroke="#bac8cb" stroke-width="1.5"/>
+    <path d="m597 183 12 0 2 12-6 7-9-5z" fill="#FFD405" stroke="#665321" stroke-width="2"/>
+    <path d="M604 202v5c0 10 13 10 13 1" stroke="#c6d1d4" stroke-width="3" stroke-linecap="round"/>
+    <!-- Hydraulic ram -->
+    <path d="m354 253 77-49" stroke="#233946" stroke-width="12" stroke-linecap="round"/>
+    <path d="m354 253 47-30" stroke="#eac308" stroke-width="8" stroke-linecap="round"/>
+    <path d="m401 223 30-19" stroke="#b8cbd0" stroke-width="5"/>
+    <!-- Carrier body and outriggers -->
+    <path d="M114 289h478v23H114z" fill="url(#metal)" stroke="#243a45" stroke-width="2"/>
+    <path d="M143 284h324v11H143z" fill="#FFD405" stroke="#665321" stroke-width="2"/>
+    <path d="M141 299h335m-295 6h310" stroke="#a2b3b9" stroke-width="1"/>
+    <path d="M103 300h38v10h-38zm456 0h44v10h-44z" fill="#eac308" stroke="#665321" stroke-width="2"/>
+    <path d="M111 309v24m485-24v24" stroke="#b2c1c5" stroke-width="5"/>
+    <path d="M99 335h24m460 0h26" stroke="#758b95" stroke-width="5" stroke-linecap="round"/>
+    <!-- Turntable and counterweight -->
+    <path d="M266 279h151l-9-18-43-13-78 3z" fill="#FFD405" stroke="#665321" stroke-width="2"/>
+    <path d="M259 254h66v26h-66z" fill="#ba980b" stroke="#665321" stroke-width="2"/>
+    <path d="M263 259h55m-55 6h55m-55 6h55" stroke="#ffe66e" stroke-width="2"/>
+    <circle cx="372" cy="254" r="9" fill="#374f59" stroke="#FFD405" stroke-width="3"/>
+    <!-- Operator cabin -->
+    <path d="m316 250 5-27 31-4 16 29-8 20h-45z" fill="#FFD405" stroke="#665321" stroke-width="2"/>
+    <path d="m324 226 24-3 12 23-38 2z" fill="#3b5967" stroke="#a7bcc3" stroke-width="1.5"/>
+    <path d="m330 226-3 19m19-20 8 19" stroke="#9bb2bb"/>
+    <!-- Driving cab -->
+    <path d="m488 290 5-35 47-6 32 12 14 23 3 12h-99z" fill="#FFD405" stroke="#665321" stroke-width="2"/>
+    <path d="m499 258 27-4 1 24-32 2z" fill="#3e5a67" stroke="#b0c1c6" stroke-width="1.5"/>
+    <path d="m532 255 22 4 15 19-36-1z" fill="#3e5a67" stroke="#b0c1c6" stroke-width="1.5"/>
+    <path d="M531 282v11m-30-10h18m47 2h13" stroke="#806500" stroke-width="2"/>
+    <path d="M576 285h8v5h-8z" fill="#f5d490"/>
+    <!-- Wheels -->
+    <g fill="#253b47" stroke="#79909b" stroke-width="2">
+      <circle cx="179" cy="314" r="23"/><circle cx="233" cy="314" r="23"/>
+      <circle cx="425" cy="314" r="23"/><circle cx="479" cy="314" r="23"/><circle cx="548" cy="314" r="23"/>
+    </g>
+    <g fill="#7b929c" stroke="#adc0c6" stroke-width="1.5">
+      <circle cx="179" cy="314" r="11"/><circle cx="233" cy="314" r="11"/>
+      <circle cx="425" cy="314" r="11"/><circle cx="479" cy="314" r="11"/><circle cx="548" cy="314" r="11"/>
+    </g>
+    <g fill="#354d58">
+      <circle cx="179" cy="314" r="4"/><circle cx="233" cy="314" r="4"/>
+      <circle cx="425" cy="314" r="4"/><circle cx="479" cy="314" r="4"/><circle cx="548" cy="314" r="4"/>
+    </g>
+  </g>
+</svg>

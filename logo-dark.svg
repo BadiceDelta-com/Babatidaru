@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 7 201 57" role="img" aria-label="Babati">
+  <g fill="none" stroke="#ffffff" stroke-width="2.35" stroke-linecap="square" stroke-linejoin="round">
+    <!-- B -->
+    <path d="M19 60 27 20h12c10 0 11 10 4 15-2 2-5 3-9 3H23m11 0c11 0 12 9 6 16-3 4-7 6-14 6h-7"/>
+    <!-- A -->
+    <path d="M50 60 72 20l5 40M58 46h17"/>
+    <!-- B -->
+    <path d="M88 60 96 20h12c10 0 11 10 4 15-2 2-5 3-9 3H92m11 0c11 0 12 9 6 16-3 4-7 6-14 6h-7"/>
+    <!-- A -->
+    <path d="m120 60 22-40 5 40m-19-14h17"/>
+    <!-- I -->
+    <path d="M202 20h10m-5 0-8 40m-5 0h10"/>
+  </g>
+  <path d="M27 11h185m-30 0-10 49" fill="none" stroke="#FFD405" stroke-width="3.3" stroke-linecap="square" stroke-linejoin="round"/>
+</svg>
